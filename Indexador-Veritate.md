@@ -1,0 +1,3 @@
+O indexador da Iniciativa Veritate rastreia, indexa, avalia e organiza artigos publicados em veículos de checagem de fatos.
+
+No momento, estamos utilizando um serviço de terceiro (SaaS) para rastreio (crawl) e raspagem de dados (scrapping) e um sistema próprio para avaliação e organização. É possível que num futuro próximo utilizemos infra-estrutura própria para rastreio/raspagem. Eventualmente, tornaremos público o sistema de avaliação.
