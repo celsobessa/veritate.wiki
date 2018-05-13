@@ -1,3 +1,5 @@
+# A Iniciativa Veritate (Veritate Initiative)
+
 Veritate é um **projeto experimental sem fins lucrativos** de agregador e busca de artigos de **checagem de fatos** de diversos veículos de imprensa e agências especializadas.
 
 > **For english version, [click here](README-EN.md).**
