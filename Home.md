@@ -22,10 +22,16 @@ Inicialmente, a iniciativa terá os seguintes componentes: [Indexador](#indexado
 
 Uma ferramenta para indexação, avaliação e organização de artigos publicados em veículos de checagem de fatos.
 
+Saiba mais em [[Indexador/Crawler Veritate|Indexador Veritate]]
+
 ### <a id="indice-publico-api">Índice Público (API)</a>
 
 Um índice público com informações sobre as checagens de fatos indexadas para **consumo por sistemas**, que poderão consultá-lo através de uma API REST, com informações apresentadas em JSON.
 
+Saiba mais sobre o índice e como usar a API em [[Índice Público / API|Índice Público de checagem de fatos Veritate]]
+
 ### <a id="agregador-busca">Agregador/Busca</a>
 
 Uma [ferramenta de busca](https://veritatesearch.wowperations.com.br/) onde as pessoas irão encontrar links para artigos dos principais sites de checagem de fatos do Brasil.
+
+Saiba mais em [[Agregador e Busca Veritate|Agregador Busca Veritate]]
