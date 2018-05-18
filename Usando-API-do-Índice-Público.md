@@ -76,4 +76,9 @@ Por exemplo, usar https://veritatecrawler.wowperations.com.br/wp-json/wp/v2/post
 
 ## Sobre o uso de WordPress e WP REST API
 
-Na atual versão, o **Índice Público Veritate é baseado em WordPress e usa a API REST padrão do WP**. As razões são discutidas mais abaixo. Esta opção se deu por vários motivos, incluindo dois que podem ajudar na adoção do Índice Público: 1) a familiaridade de um grande número de desenvolvedores com a plataforma e suas APIs e 2) abundância de referências de como usar a [WP REST API](https://developer.wordpress.org/rest-api/)
+Com dito acima, o **Índice Público Veritate é baseado em WordPress e usa a API REST padrão do WP**. As razões serão discutidas num post futuro, mas duas delas podem ser destacadas:
+
+* O projeto hoje é tocado por apenas uma pessoa e para economizar tempo e recursos, faz sentido utilizar o maior número possível de soluções prontas e maduras, que já tenham diversas questões de performance e segurança resolvidas;
+* Para estimular o uso fácil e rápido do Índice, faz sentido utilizar algo já conhecido e que desenvolvedores já tenham familiaridade e que já contem bom bastante referência técnica.
+
+O WordPress é um sistema maduro, com um grande número de desenvolvedores utilizando suas APIs e abundância de referências de como usar a [WP REST API](https://developer.wordpress.org/rest-api/)
