@@ -4,4 +4,4 @@ Por exemplo, uma pessoa que procurar a expressão "Lava Jato" verá uma série d
 
 *Uma prova de conceito da busca* pode ser acessada  [aqui](https://veritatesearch.wowperations.com.br/) . Como é um trabalho em progresso, é possível que erros aconteçam e que em alguns momentos a busca não esteja atualizada(*).
 
-* última atualização em 06/05/2018
+* última atualização em 17/05/2018
