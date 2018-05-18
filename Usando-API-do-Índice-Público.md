@@ -65,14 +65,14 @@ Você pode usar parâmetros na URL de requisição para modificar o número de �
 
 ### Número de ítens
 
-* use ?per_page= para configurar o número de ítens que devem ser retornados numa resposta. Aceita um número entre 1 e 100.
-Por exemplo, usar https://veritatecrawler.wowperations.com.br/wp-json/wp/v2/posts?per_page=20 solicita 20 ítens na resposta
-* use ?offset= para pular um número de ítens no ínicio da lista. Por exemplo,  https://veritatecrawler.wowperations.com.br/wp-json/wp/v2/posts/wp/v2/posts?offset=10 vai trazer 10 resultados começando a partir do resultado 11
+* use `?per_page=` para configurar o número de ítens que devem ser retornados numa resposta. Aceita um número entre 1 e 100.
+Por exemplo, usar `https://veritatecrawler.wowperations.com.br/wp-json/wp/v2/posts?per_page=20` solicita 20 ítens na resposta
+* use `?offset=` para pular um número de ítens no início da lista. Por exemplo,  `https://veritatecrawler.wowperations.com.br/wp-json/wp/v2/posts/wp/v2/posts?offset=10` vai trazer 10 resultados começando a partir do resultado 11
 
 ### Ordenação
 
-* use ?order=: para definir se os conteúdos virão em ordem ascendente ( `?order=asc` ) ou descendente ( `?order=desc` ). O padrão é ordem descendente.
-* use ?orderby= para estabelecer por qual campo os ítens serão ordenados, as opção válidas são are "date" (data), "id" (identificador numérico) e "title" (título).
+* use `?order=` para definir se os conteúdos virão em ordem ascendente ( `?order=asc` ) ou descendente ( `?order=desc` ). O padrão é ordem descendente.
+* use `?orderby=` para estabelecer por qual campo os ítens serão ordenados, as opção válidas são are "date" (data), "id" (identificador numérico) e "title" (título).
 
 ## Sobre o uso de WordPress e WP REST API
 
