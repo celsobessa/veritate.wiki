@@ -39,7 +39,7 @@ Para obter uma lista com as 10 checagens mais recentes, basta fazer uma consulta
 	}
 ]
 ```
-A descrição dos campos da resposta esta [disponível aqui](#sobre-o-uso-de-wordpress-e-wp-rest-api).
+A descrição dos campos da resposta esta [disponível aqui](#campos-da-resposta-json).
 
 ### Modificando o número, paginação e ordenação dos resultados
 
@@ -98,7 +98,7 @@ Para obter as informações de um ítem específicos, basta fazer uma consulta a
 }
 ```
 
-## Campos da resposta JSON do Índice Público Veritate
+## Campos da resposta JSON
 
 As respostas JSON do índice Veritate contém os seguintes campos
 
