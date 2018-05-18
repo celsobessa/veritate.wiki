@@ -1,4 +1,5 @@
 * [[Sobre o Projeto|Home]]
   * [[Indexador/Crawler Veritate|Indexador Veritate]]
   * [[Índice Público / API|Índice Público de checagem de fatos Veritate]]
+    * [[Usando API do Índice Público|Usando API do Índice Público]]
   * [[Agregador e Busca Veritate|Agregador Busca Veritate]]
