@@ -1,6 +1,6 @@
 # A Iniciativa Veritate (Veritate Initiative)
 
-Veritate é um **projeto experimental sem fins lucrativos** para fortalecer checagens de fatos no Brasil. Composto por [Indexador](#indexador), [Índice Público/API](#indice-publico-api), e [Agregador/Busca](#agregador-busca) reunindo artigos diversas agências de **checagem de fatos**.
+Veritate é um **projeto experimental sem fins lucrativos** para fortalecer checagens de fatos no Brasil. Composto por [Indexador](#indexador), [Índice Público/API](#indice-publico-api), e [Agregador/Busca](https://busca.veritate.ong.br) reunindo artigos diversas agências de **checagem de fatos**.
 
 > **For english version, [click here](README-EN.md).**
 
@@ -32,6 +32,8 @@ Saiba mais sobre o índice e como usar a API em [[Índice Público / API|Índice
 
 ### <a id="agregador-busca">Agregador/Busca</a>
 
-Uma [ferramenta de busca](https://veritatesearch.wowperations.com.br/) onde as pessoas irão encontrar links para artigos dos principais sites de checagem de fatos do Brasil.
+Uma [ferramenta de busca](https://busca.veritate.ong.br/) onde as pessoas podem encontrar links para artigos dos principais sites de checagem de fatos do Brasil.
 
-Saiba mais em [[Agregador e Busca Veritate|Agregador Busca Veritate]]
+Para usar a busca, acesse [busca.veritate.ong.br](https://busca.veritate.ong.br/)
+
+E para saber mais sobre seu funcionamento visite a seção [[Agregador e Busca Veritate|Agregador Busca Veritate]] na Wiki.
