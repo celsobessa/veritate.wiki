@@ -1,6 +1,8 @@
 Um índice público com informações sobre as checagens de fatos indexadas para **consumo por sistemas**, que poderão consultá-lo através de uma _API REST_, com **informações apresentadas em JSON**.
 
-É a partir desta API que alimentamos a busca Veritate e **terceiros poderão criar novos serviços, apps, etc com as informações do índice público**.  Por exemplo, _um plugin de WordPress poderia apresentar links de checagem de fatos para palavras-chave usadas no post de um blog.
+É a partir desta API que alimentamos a busca Veritate e **terceiros poderão criar novos serviços, apps, etc com as informações do índice público**.  Por exemplo, um plugin de WordPress poderia apresentar links de checagem de fatos para palavras-chave usadas no post de um blog.
+
+De fato, nós usamos este índice e a API para criar o [buscador](https://busca.veritate.ong.br/)
 
 ## Fazendo uma consulta
 
