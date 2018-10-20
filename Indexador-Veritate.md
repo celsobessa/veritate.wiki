@@ -1,8 +1,8 @@
 # Visão Geral
 
-O indexador da Iniciativa Veritate rastreia, indexa, avalia e organiza artigos publicados em veículos de checagem de fatos. Neste momento, apenas [Agência Lupa](http://piaui.folha.uol.com.br/lupa/), [Agência Pública](https://apublica.org/checagem/) and [Aos Fatos](https://aosfatos.org).
+O indexador da Iniciativa Veritate rastreia, indexa, avalia e organiza artigos publicados em veículos de checagem de fatos. Neste momento, apenas [Agência Lupa](https://piaui.folha.uol.com.br/lupa/), [Agência Pública](https://apublica.org/checagem/) and [Aos Fatos](https://aosfatos.org).
 
-Se você quer sugerir algum veículo para ser indexado, abra uma "issue" [no repositório oficial](https://github.com/celsobessa/veritate/issues) com as seguintes informações: 
+Se você quer sugerir algum veículo para ser indexado, abra uma "issue" [no repositório oficial](https://github.com/celsobessa/veritate/issues) ou envie um email para contato{arroba}veritate[ponto]ong[ponto]br com as seguintes informações: 
 
 - Nome do Veículo
 - URL do veículo
